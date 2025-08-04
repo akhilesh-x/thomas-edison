@@ -2,6 +2,12 @@
 
 A powerful and elegant Chrome extension for scraping tweets from Twitter/X user profiles with real-time status updates and keyboard shortcuts.
 
+## 🙏 Credits
+
+**Original Idea & Name**: [@haildhruv](https://x.com/haildhruv) on X/Twitter
+
+This extension was inspired by and named after the concept shared by @haildhruv. The "Thomas Edison" branding and lightbulb theme were taken directly from their original idea.
+
 ![Thomas Edison Extension](icons/icon128.png)
 
 ## ✨ Features
