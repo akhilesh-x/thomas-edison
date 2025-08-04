@@ -2,6 +2,17 @@
 
 A powerful and elegant Chrome extension for scraping tweets from Twitter/X user profiles with real-time status updates and keyboard shortcuts.
 
+## ⚠️ **IMPORTANT WARNING**
+
+**🚨 USE AT YOUR OWN RISK: This extension may violate X/Twitter's Terms of Service. Using automated tools to scrape data from X/Twitter could result in account suspension or other penalties. The developers are not responsible for any consequences arising from the use of this extension.**
+
+**📋 Terms of Service Considerations:**
+- **Account Suspension Risk**: X/Twitter actively monitors for automated scraping
+- **Rate Limiting**: Excessive requests may trigger account restrictions  
+- **Legal Compliance**: Ensure your use complies with local laws and X/Twitter's ToS
+- **Personal Use Only**: This tool is for educational and personal use
+- **No Warranty**: Use at your own discretion and risk
+
 ## 🙏 Credits
 
 **Original Idea & Name**: [@haildhruv](https://x.com/haildhruv) on X/Twitter
