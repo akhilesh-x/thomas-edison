@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thomas Edison</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <!-- Title Bar -->
+        <div class="title-bar">
+            <h1>Thomas Edison</h1>
+        </div>
+
+        <!-- Scraping Mode Section -->
+        <div class="section">
+            <label class="section-label">Scraping Mode</label>
+            <div class="mode-buttons">
+                <button id="autoScrollBtn" class="mode-btn active" data-mode="auto-scroll">
+                    Auto-Scroll
+                </button>
+                <button id="manualBtn" class="mode-btn" data-mode="manual">
+                    Manual
+                </button>
+            </div>
+        </div>
+
+        <!-- Action Buttons Section -->
+        <div class="section">
+            <button id="startBtn" class="action-btn primary">
+                Start Scraping
+            </button>
+            <button id="stopBtn" class="action-btn secondary">
+                Stop Scraping
+            </button>
+        </div>
+
+        <!-- Shortcut Info Section -->
+        <div class="section shortcut-info">
+            <div class="shortcut-label">⌨️ Quick Stop:</div>
+            <div class="shortcut-key">Ctrl + Shift + S</div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

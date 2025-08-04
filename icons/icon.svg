@@ -1,0 +1,20 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bulbGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD900;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Lightbulb base -->
+  <ellipse cx="64" cy="100" rx="12" ry="6" fill="#404040"/>
+  
+  <!-- Lightbulb body -->
+  <path d="M 64 20 C 40 20 20 40 20 64 C 20 80 28 94 40 100 L 64 100 L 88 100 C 100 94 108 80 108 64 C 108 40 88 20 64 20 Z" fill="url(#bulbGradient)"/>
+  
+  <!-- Lightbulb filament -->
+  <path d="M 50 40 L 78 40 M 50 50 L 78 50 M 50 60 L 78 60 M 50 70 L 78 70" stroke="#404040" stroke-width="2" fill="none"/>
+  
+  <!-- Lightbulb glow effect -->
+  <ellipse cx="64" cy="64" rx="30" ry="30" fill="none" stroke="#FFD900" stroke-width="2" opacity="0.3"/>
+</svg> 

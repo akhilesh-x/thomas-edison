@@ -1,0 +1,161 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    width: 250px;
+    background-color: #282828;
+    color: #E7E9EA;
+    font-size: 14px;
+}
+
+.popup-container {
+    background-color: #282828;
+    padding: 16px;
+    width: 250px;
+}
+
+/* Title Bar */
+.title-bar {
+    background-color: #FFD900;
+    margin: -16px -16px 16px -16px;
+    padding: 12px 16px;
+    text-align: center;
+}
+
+.title-bar h1 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000000;
+    margin: 0;
+}
+
+/* Section styling */
+.section {
+    margin-bottom: 16px;
+}
+
+.section-label {
+    display: block;
+    color: #E7E9EA;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+/* Mode buttons container */
+.mode-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.mode-btn {
+    flex: 1;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.mode-btn.active {
+    background-color: #FFD900;
+    color: #000000;
+}
+
+.mode-btn:not(.active) {
+    background-color: #404040;
+    color: #E7E9EA;
+}
+
+.mode-btn:not(.active):hover {
+    background-color: #4A4A4A;
+}
+
+.mode-btn.active:hover {
+    background-color: #E6C300;
+}
+
+/* Action buttons */
+.action-btn {
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 8px;
+}
+
+.action-btn:last-child {
+    margin-bottom: 0;
+}
+
+.action-btn.primary {
+    background-color: #FFD900;
+    color: #000000;
+}
+
+.action-btn.primary:hover {
+    background-color: #E6C300;
+}
+
+.action-btn.secondary {
+    background-color: #404040;
+    color: #E7E9EA;
+}
+
+.action-btn.secondary:hover {
+    background-color: #4A4A4A;
+}
+
+.action-btn:active {
+    transform: translateY(1px);
+}
+
+/* Focus states for accessibility */
+.mode-btn:focus,
+.action-btn:focus {
+    outline: 2px solid #FFD900;
+    outline-offset: 2px;
+}
+
+.mode-btn:focus:not(.active) {
+    outline-color: #E7E9EA;
+}
+
+/* Shortcut info section */
+.shortcut-info {
+    background-color: #1A1A1A;
+    border: 1px solid #404040;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 8px;
+    text-align: center;
+}
+
+.shortcut-label {
+    color: #71767B;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.shortcut-key {
+    color: #FFD900;
+    font-weight: bold;
+    font-size: 13px;
+    font-family: 'Courier New', monospace;
+    background-color: #282828;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid #FFD900;
+    display: inline-block;
+}
